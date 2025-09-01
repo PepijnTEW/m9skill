@@ -1,0 +1,55 @@
+html {
+  font-size: 62.5%;
+}
+body {
+  background-image: linear-gradient(to top, #ff0844 0%, #ffb199 100%);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: 100% 100%;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.flex_container {
+  display: flex;
+  overflow: hidden;
+  gap: 4rem;
+}
+#main_container {
+  height: 100vh;
+  width: 100vw;
+  padding: 5rem;
+  box-sizing: border-box;
+}
+#side_bar {
+  flex: 1;
+  flex-direction: column;
+}
+#logo_container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#logo {
+  width: 20rem;
+}
+#info {
+  flex: 2;
+  background: #ffffff;
+  border-radius: 20px;
+}
+#img_container {
+  display: grid;
+  grid-template-columns: 50% 50%;
+  gap: 2.5rem;
+  flex: 3;
+}
+
+.imgs {
+  object-fit: cover;
+  width: 95%;
+  border-radius: 20px;
+  transition: opacity 0.5s ease;
+  opacity: 1;
+}
